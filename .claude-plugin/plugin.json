@@ -1,8 +1,8 @@
 {
   "name": "pokpok",
   "displayName": "POKPOK",
-  "version": "6.0.0",
-  "description": "POKPOK measures how people and AI answer engines read a brand's web presence, and reports where the two readings disagree. Connects Claude to POKPOK's reports (server v6): a POKPOK page with key numbers, cards and infographics in a chat that can draw it, the numbers as tables elsewhere; adds Dr HAOS, POKPOK's Brand Perception Agent.",
+  "version": "8.0.0",
+  "description": "POKPOK measures how people and AI answer engines read a brand's web presence, and shows where the two tell different stories across 17 brand-strategy markers. Connects Claude to POKPOK's reports (plugin 8): a POKPOK page with key numbers, cards and infographics in a chat that can draw it, the numbers as tables elsewhere, AI visibility read live from POKPOK's tracker; adds Dr HAOS, POKPOK's Brand Perception Agent.",
   "author": {
     "name": "POKPOK",
     "url": "https://pokpok.ai"

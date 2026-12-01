@@ -6,11 +6,12 @@ description: Connect the POKPOK brand-perception server after installing the POK
 # Connecting POKPOK
 
 The plugin registers one remote MCP server, `pokpok`, at
-`https://auth.pokpok.ai/functions/v1/pokpok-mcp-v6/private`. It is POKPOK's signed-in address: every
-tool is refused until the person has signed in once. It uses OAuth with dynamic client registration;
+`https://auth.pokpok.ai/functions/v1/pokpok-plugin-8`. Public reports and the three explanation tools
+(`pokpok_explain_metric`, `pokpok_explain_topic`, `pokpok_checklist`) work without an account; the person's
+own brand, purchased reports, the live tracker and shareable pages ask for a sign-in once, when first needed. It uses OAuth with dynamic client registration;
 nothing has to be pasted.
 
-**In Claude Code** (terminal, desktop app, IDE): the server shows "needs authentication" until the
+**In Claude Code** (terminal, desktop app, IDE): to sign in ahead of time, the
 person runs `/mcp`, picks `pokpok` and chooses **Authenticate**. A browser opens on `pokpok.ai/signin`.
 
 **In claude.ai**: the first call to a POKPOK tool makes Claude show a **Connect** card. Ask the user to
