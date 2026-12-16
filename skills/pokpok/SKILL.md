@@ -13,9 +13,11 @@ measured, not reasoned.
 ## Whose brand
 
 "Our brand", "us", "my site", "we", or no brand named: call the brand tools with **no `brand`**; POKPOK resolves the
-signed-in person's own report. The plugin's server needs a POKPOK sign-in before any tool answers: in Claude Code the person
-runs `/mcp`, picks `pokpok` and authenticates (email and password on pokpok.ai, then Allow); in claude.ai they press the
-Connect card. Until then every tool is refused, so say that first and call again after they sign in. Name a brand only when
+signed-in person's own report. Public reports, `pokpok_explain_metric`, `pokpok_explain_topic` and `pokpok_checklist` answer
+without an account: call them straight away and never ask for a sign-in first. The person's own brand, the reports they
+bought, the live tracker and shareable pages need a POKPOK sign-in: only when a tool asks for it, tell the person how (in
+Claude Code `/mcp`, pick `pokpok`, authenticate with email and password on pokpok.ai, then Allow; in claude.ai the Connect
+card) and call again after they sign in. Name a brand only when
 they ask about a different one (a competitor, a client, a named company). When a name is unclear or matches several brands,
 `pokpok_find` first, then ask which one.
 

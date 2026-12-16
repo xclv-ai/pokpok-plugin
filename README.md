@@ -78,6 +78,11 @@ explanations, without sign-in: `pokpok_explain_metric` · `pokpok_explain_topic`
 Open `https://auth.pokpok.ai/functions/v1/pokpok-plugin-8` in a browser to see the live server version
 and when it was built.
 
+## What changed in 8.0.1
+
+- The pokpok skill no longer asks for a sign-in before public reports and explanations, which need none.
+- Two unused pictures removed from the package.
+
 ## What changed in 8.0.0 (from 6.0.0)
 
 - Three explanation tools that work without sign-in: one POKPOK metric explained (`pokpok_explain_metric`),
