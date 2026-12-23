@@ -33,10 +33,13 @@ they ask about a different one (a competitor, a client, a named company). When a
 3. For two to ten brands side by side, use `pokpok_compare`. For a category, `pokpok_category_report`. For an Amazon listing,
    `pokpok_listing_report`. For what a number means, `pokpok_define` or `pokpok_explain_metric`; for a topic,
    `pokpok_explain_topic`.
-4. Pictures are optional building blocks, not a template. In claude.ai or the Claude desktop app, when a picture makes your
-   answer clearer, call `pokpok_show` with a page form holding only the elements this answer needs: key numbers, a brand
-   card, a leaderboard, a heat grid, cards, steps. Use the ready-made full pages (`{brand}`, `{brands:[…]}`, `{top:{…}}`) only
-   when the person asks for an overview or the whole page. Keep writing your full answer beside any picture.
+4. In claude.ai or the Claude desktop app, every answer built on POKPOK numbers has a part drawn in POKPOK's design, beside
+   your full written answer. After reading the data, call `pokpok_show` with a page form holding the elements this question
+   needs, for example key numbers, a brand card, a leaderboard, a heat grid, cards or steps. The question decides which
+   elements and how many, so two different questions get two different drawings. The explanation tools and the checklist
+   draw their own page, and that is the drawn part of those answers. Use the ready-made full pages (`{brand}`,
+   `{brands:[…]}`, `{top:{…}}`) when the person asks for an overview or the whole page. The written answer stays complete on
+   its own: every number, reason and fix is in your words too.
 5. In Claude Code or any other terminal, do not call `pokpok_show`: the person sees nothing there. If a `pokpok_show` result
    arrives in your context as HTML, the host did not draw it: never say a page was shown.
 6. Call `pokpok_page` only when the person asks for a page to share (sign-in required).

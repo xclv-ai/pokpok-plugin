@@ -2,7 +2,7 @@
   "name": "pokpok",
   "displayName": "POKPOK",
   "version": "9.0.1",
-  "description": "POKPOK measures how people and AI answer engines read a brand's web presence, and shows where the two tell different stories across 17 brand-strategy markers. Connects Claude to POKPOK's reports (plugin 9): answers to the question asked, in Claude's own words, with POKPOK key numbers, cards and infographics drawn where they help, AI visibility read live from POKPOK's tracker; adds Dr HAOS, POKPOK's Brand Perception Agent.",
+  "description": "POKPOK measures how people and AI answer engines read a brand's web presence, and shows where the two tell different stories across 17 brand-strategy markers. Connects Claude to POKPOK's reports (plugin 9): answers to the question asked, in Claude's own words, with POKPOK key numbers, cards and infographics drawn beside them, AI visibility read live from POKPOK's tracker; adds Dr HAOS, POKPOK's Brand Perception Agent.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "POKPOK",

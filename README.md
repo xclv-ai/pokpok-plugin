@@ -67,7 +67,9 @@ and when it was built.
 
 ## What changed in 9.0.1
 
-- Setup text shortened; the tools, the answers and the server address are the same as in 9.0.0.
+- In claude.ai and the Claude desktop app, every answer built on POKPOK numbers has a part drawn in POKPOK's design, chosen
+  for the question, beside the full written answer.
+- Setup text shortened. The tools and the server address are the same as in 9.0.0.
 
 ## What changed in 9.0.0 (from 8.0.1)
 
