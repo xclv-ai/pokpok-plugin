@@ -33,30 +33,17 @@ table; ask follow-up questions as normal.
 
 | Part | Purpose |
 |---|---|
-| `.mcp.json` | the POKPOK remote server, plugin 9 (22 tools: 21 read-only, one that publishes a shareable page) |
+| The POKPOK connection | the POKPOK remote server, plugin 9 (22 tools: 21 read-only, one that publishes a shareable page) |
 | `skills/pokpok/` | when to use POKPOK, which tool reads what, where the in-chat page can be drawn, and the rules the answers follow |
 | `skills/dr-haos/` | Dr HAOS's voice and answer form, from the text the live agent on pokpok.ai runs on, without its length limits |
 | `SETUP.md` | how the sign-in works in Claude Code and in claude.ai |
 
 The Dr HAOS skill is made from POKPOK's own file for the live agent; it answers when he is asked for by name.
 
-## Install
-
-```
-/plugin marketplace add xclv-ai/pokpok-plugin
-/plugin install pokpok@pokpok-marketplace
-```
-
-Try it from a folder without installing: `claude --plugin-dir <path to this folder>`.
-
-Without the plugin, add the server as a custom connector in Claude: **Settings → Connectors → Add
-custom connector**, name `POKPOK`, address
-`https://auth.pokpok.ai/functions/v1/pokpok-plugin-8`.
-
 ## Accounts and data
 
 Public reports and the three explanation tools need no account. Your own brand, your purchased reports,
-the live tracker and shareable pages ask you to sign in once with your POKPOK **email and password** (Claude Code: `/mcp` → `pokpok` → Authenticate; claude.ai: the Connect card; see
+the live tracker and shareable pages ask you to sign in once with your POKPOK **email and password**, from the Connect card Claude shows (see
 `SETUP.md`). A customer's own report ("our
 brand") needs a purchase or subscription at [pokpok.ai](https://pokpok.ai). Every number the tools return
 is a stored measurement with the date it was measured; the tools never estimate.
@@ -77,6 +64,10 @@ explanations, without sign-in: `pokpok_explain_metric` · `pokpok_explain_topic`
 
 Open `https://auth.pokpok.ai/functions/v1/pokpok-plugin-8` in a browser to see the live server version
 and when it was built.
+
+## What changed in 9.0.1
+
+- Setup text shortened; the tools, the answers and the server address are the same as in 9.0.0.
 
 ## What changed in 9.0.0 (from 8.0.1)
 

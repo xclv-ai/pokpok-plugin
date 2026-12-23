@@ -12,7 +12,7 @@ own brand, purchased reports, the live tracker and shareable pages ask for a sig
 nothing has to be pasted.
 
 **In Claude Code** (terminal, desktop app, IDE): to sign in ahead of time, the
-person runs `/mcp`, picks `pokpok` and chooses **Authenticate**. A browser opens on `pokpok.ai/signin`.
+person opens the list of connected servers, picks `pokpok` and chooses **Authenticate**. A browser opens on `pokpok.ai/signin`.
 
 **In claude.ai**: the first call to a POKPOK tool makes Claude show a **Connect** card. Ask the user to
 press it. The same sign-in page opens.

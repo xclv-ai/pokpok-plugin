@@ -16,7 +16,7 @@ measured, not reasoned.
 signed-in person's own report. Public reports, `pokpok_explain_metric`, `pokpok_explain_topic` and `pokpok_checklist` answer
 without an account: call them straight away and never ask for a sign-in first. The person's own brand, the reports they
 bought, the live tracker and shareable pages need a POKPOK sign-in: only when a tool asks for it, tell the person how (in
-Claude Code `/mcp`, pick `pokpok`, authenticate with email and password on pokpok.ai, then Allow; in claude.ai the Connect
+Claude Code open the list of connected servers, pick `pokpok`, authenticate with email and password on pokpok.ai, then Allow; in claude.ai the Connect
 card) and call again after they sign in. Name a brand only when
 they ask about a different one (a competitor, a client, a named company). When a name is unclear or matches several brands,
 `pokpok_find` first, then ask which one.
