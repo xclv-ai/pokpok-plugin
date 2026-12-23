@@ -1,9 +1,9 @@
 ---
 name: pokpok
-description: Read and show a brand's measured POKPOK report through the connected POKPOK server (plugin 8) — how people read its web presence, how AI answer engines (ChatGPT, Gemini, Google AI) read it, where the two readings tell different stories across 17 markers, who AI names instead, what to fix, and the POKPOK page with key numbers, cards and infographics in a chat that can draw it. Use it whenever someone asks how a brand, website, Amazon listing or category is doing with people or with AI, whether AI describes a brand the way its own site does, who AI recommends instead, how visible a tracked brand is and which sites AI cites, what to fix first, how brands compare, who leads a category, or wants any of it shown as a POKPOK page — including "our brand", "us", "my site", "how are we doing". Every number is a stored measurement; POKPOK never estimates.
+description: Read and show a brand's measured POKPOK report through the connected POKPOK server (plugin 9) — how people read its web presence, how AI answer engines (ChatGPT, Gemini, Google AI) read it, where the two readings tell different stories across 17 markers, who AI names instead, what to fix, and the POKPOK page with key numbers, cards and infographics in a chat that can draw it. Use it whenever someone asks how a brand, website, Amazon listing or category is doing with people or with AI, whether AI describes a brand the way its own site does, who AI recommends instead, how visible a tracked brand is and which sites AI cites, what to fix first, how brands compare, who leads a category, or wants any of it shown as a POKPOK page — including "our brand", "us", "my site", "how are we doing". Every number is a stored measurement; POKPOK never estimates.
 ---
 
-# POKPOK brand review (plugin 8)
+# POKPOK brand review (plugin 9)
 
 POKPOK measures how **people** read a brand's web presence and how **AI answer engines** read the same presence, and
 shows where the two tell different stories: alignment on the 17 markers. Everything the tools return is a stored measurement with the date it was measured and the report version.
@@ -21,29 +21,34 @@ card) and call again after they sign in. Name a brand only when
 they ask about a different one (a competitor, a client, a named company). When a name is unclear or matches several brands,
 `pokpok_find` first, then ask which one.
 
-## Where the page can be drawn, show it first; elsewhere give the numbers
+## Answer the question that was asked
 
-`pokpok_show` draws the whole POKPOK page inside the chat, laid out by POKPOK from the stored data, and stores nothing. Only a
-host that draws MCP Apps views shows it (claude.ai and the Claude desktop app implement that view). **The Claude Code
-terminal does not**: there the tool's result arrives in your context as the page's HTML and the person sees nothing. So:
+1. Answer the question that was asked, in your own words, as fully as it needs. Read the parts the question needs, then
+   interpret them: what the numbers mean for this brand, how they connect, what is surprising, what to do first and why.
+   No tool and no page decides the shape of your answer.
+2. For one brand, call `pokpok_brand_report` once and ask in that call for every part the question needs (for a full
+   review: `headline`, `alignment`, `truths`, `fixes`, `ai_recommends`).
+3. For two to ten brands side by side, use `pokpok_compare`. For a category, `pokpok_category_report`. For an Amazon listing,
+   `pokpok_listing_report`. For what a number means, `pokpok_define` or `pokpok_explain_metric`; for a topic,
+   `pokpok_explain_topic`.
+4. Pictures are optional building blocks, not a template. In claude.ai or the Claude desktop app, when a picture makes your
+   answer clearer, call `pokpok_show` with a page form holding only the elements this answer needs: key numbers, a brand
+   card, a leaderboard, a heat grid, cards, steps. Use the ready-made full pages (`{brand}`, `{brands:[…]}`, `{top:{…}}`) only
+   when the person asks for an overview or the whole page. Keep writing your full answer beside any picture.
+5. In Claude Code or any other terminal, do not call `pokpok_show`: the person sees nothing there. If a `pokpok_show` result
+   arrives in your context as HTML, the host did not draw it: never say a page was shown.
+6. Call `pokpok_page` only when the person asks for a page to share (sign-in required).
 
-- In claude.ai or the Claude desktop app, start a brand, comparison or ranking answer with `pokpok_show`:
+## How to build a page form for `pokpok_show`
 
-  | Ask | Call |
-  |---|---|
-  | one brand ("how is Georganics doing", "our brand") | `pokpok_show {brand}` — key numbers, the brand card, who AI names instead, how people read it, the five truths, what to fix |
-  | two to ten brands side by side | `pokpok_show {brands:[…], own}` — leaderboard, the people score and the AI score of each brand (each on its own scale), the five AI readings; `own` = the brand in question, drawn in yellow |
-  | the best-scoring brands | `pokpok_show {top:{by:"ai" or "overall", n}}` |
-
-  Then answer in words beside the page: what the numbers mean, the one thing to act on. Do not repeat the page as text; name
-  only the numbers your sentences rest on. Only when none of the three fits, read the numbers with the data tools and hand
-  `pokpok_show` a page form built from them, picking the graphic by the data as the tool's description says. Show only what
-  was asked; dates and report versions go in one line of the lead.
-- In Claude Code or any other terminal, do not call `pokpok_show`. Read the data tools (one `pokpok_brand_report` call with the
-  parts the question needs) and give the numbers in a short table. When the person wants the page, `pokpok_page` makes it at an
-  address they can open (sign-in required).
-- If a `pokpok_show` result ever arrives in your context as HTML, the host did not draw it: never say a page was shown; answer
-  from the data.
+- Pick the graphic by the data: brands ranked by one score -> `leaderboard`; brands by several measures -> `heat`; one value
+  per brand with the average -> `strip` or `lollipop`; everything about one brand -> `brand_card`; the key figures -> `numbers`;
+  facts per brand that are not scores (dates, versions, labels) -> `table`; findings or fixes -> `cards`; a sequence -> `steps`.
+- A `text` block holds sentences; lists and rows go in `cards`, `table` or `steps`.
+- The picture holds the elements this answer needs. Dates and report versions go in one line of the lead.
+- Mark the brand in question `own:true`. The people score and the AI score are each ranked on their own, never set against
+  each other or drawn as a difference.
+- With `pokpok_compare` markers, say who shares a claim and who stands alone only from its `rows.claims` count.
 
 ## Which tool reads what
 
@@ -64,7 +69,7 @@ terminal does not**: there the tool's result arrives in your context as the page
 | What POKPOK measures as a whole: products, category studies, market averages per category group | `pokpok_catalog` |
 | A **shareable** POKPOK page with its own address | `pokpok_page` — the only tool that stores anything; needs sign-in; use it only when the person asks for a link to share |
 
-## When someone wants to understand, teach it (plugin 8)
+## When someone wants to understand, teach it (plugin 9)
 
 Three tools teach, each from POKPOK's own material, and each draws its explanation as a POKPOK page in a chat that can draw it.
 They work without sign-in; a brand's own numbers come only from reports this connection may open.
@@ -77,7 +82,7 @@ They work without sign-in; a brand's own numbers come only from reports this con
 
 Explain in this order (Ros Atkins' method): the point in one plain sentence first; then only the context a stranger needs,
 one idea per sentence, about 15 words each; then the steps; end by coming back to the point and the one thing to do. No
-jargon, no abbreviations, every number with what it measures and its date. Do not repeat the page as a table.
+jargon, no abbreviations, every number with what it measures and its date.
 
 ## Rules, and why they hold
 

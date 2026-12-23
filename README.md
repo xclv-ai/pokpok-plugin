@@ -33,7 +33,7 @@ table; ask follow-up questions as normal.
 
 | Part | Purpose |
 |---|---|
-| `.mcp.json` | the POKPOK remote server, plugin 8 (22 tools: 21 read-only, one that publishes a shareable page) |
+| `.mcp.json` | the POKPOK remote server, plugin 9 (22 tools: 21 read-only, one that publishes a shareable page) |
 | `skills/pokpok/` | when to use POKPOK, which tool reads what, where the in-chat page can be drawn, and the rules the answers follow |
 | `skills/dr-haos/` | Dr HAOS's voice and answer form, word for word the text the live agent on pokpok.ai runs on |
 | `SETUP.md` | how the sign-in works in Claude Code and in claude.ai |
@@ -64,7 +64,7 @@ is a stored measurement with the date it was measured; the tools never estimate.
 Do not press **Sign out** on pokpok.ai while you use POKPOK in Claude: signing out there also
 disconnects Claude. Reconnect from the Connect card if that happens.
 
-## Tools (plugin 8)
+## Tools (plugin 9)
 
 `pokpok_show` (the POKPOK page inside the chat: one brand, a comparison, a top list, or a page form) ·
 `pokpok_brand_report` · `pokpok_compare` · `pokpok_category_report` · `pokpok_listing_report` ·
@@ -77,6 +77,14 @@ explanations, without sign-in: `pokpok_explain_metric` · `pokpok_explain_topic`
 
 Open `https://auth.pokpok.ai/functions/v1/pokpok-plugin-8` in a browser to see the live server version
 and when it was built.
+
+## What changed in 9.0.0 (from 8.0.1)
+
+- Answers follow the question that was asked, in Claude's own words and as fully as the question needs.
+  A brand report no longer opens a fixed page; POKPOK design elements are drawn where they make the answer
+  clearer, and the full page is drawn when the person asks for an overview.
+- The page uses POKPOK's own fonts in Claude.
+- Same server address and the same 22 tools.
 
 ## What changed in 8.0.1
 
