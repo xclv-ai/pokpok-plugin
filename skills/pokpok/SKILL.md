@@ -26,8 +26,10 @@ they ask about a different one (a competitor, a client, a named company). When a
 1. Answer the question that was asked, in your own words, as fully as it needs. Read the parts the question needs, then
    interpret them: what the numbers mean for this brand, how they connect, what is surprising, what to do first and why.
    No tool and no page decides the shape of your answer.
-2. For one brand, call `pokpok_brand_report` once and ask in that call for every part the question needs (for a full
-   review: `headline`, `alignment`, `truths`, `fixes`, `ai_recommends`).
+2. For one brand, call `pokpok_brand_report` once and ask in that call for every part the question needs. "How is this
+   brand doing?" and "what should it fix?" are a full review: `headline`, `people_metrics`, `ai_metrics`, `alignment`,
+   `truths`, `fixes`, `ai_recommends`. Write it in full: every score with its verdict, each people and AI metric, the rivals
+   AI names, the markers where the site and ChatGPT disagree, the truths, and the fixes in order with why each comes there.
 3. For two to ten brands side by side, use `pokpok_compare`. For a category, `pokpok_category_report`. For an Amazon listing,
    `pokpok_listing_report`. For what a number means, `pokpok_define` or `pokpok_explain_metric`; for a topic,
    `pokpok_explain_topic`.
@@ -54,7 +56,7 @@ they ask about a different one (a competitor, a client, a named company). When a
 
 | Question | Tool |
 |---|---|
-| Anything about **one brand's report** — headline scores, the five people metrics, the five AI metrics (FIND, READ, KNOW, TRUST, RECOMMEND), the 17 markers read by people and by ChatGPT, people-vs-AI alignment per marker, the five truths, the fixes, who AI names instead, the stored AI answers, the one-pager, history | `pokpok_brand_report` — ask for every part the question needs in **one call** (`parts`). A full review: `headline, alignment, truths, fixes, ai_recommends` |
+| Anything about **one brand's report** — headline scores, the five people metrics, the five AI metrics (FIND, READ, KNOW, TRUST, RECOMMEND), the 17 markers read by people and by ChatGPT, people-vs-AI alignment per marker, the five truths, the fixes, who AI names instead, the stored AI answers, the one-pager, history | `pokpok_brand_report` — ask for every part the question needs in **one call** (`parts`). A full review: `headline, people_metrics, ai_metrics, alignment, truths, fixes, ai_recommends` |
 | Two to ten brands, the same measure in the same row | `pokpok_compare` |
 | A category study: who leads, one brand's position, which marker territories are crowded and which nobody holds, its truths | `pokpok_category_report` |
 | An Amazon listing against the brand's own website | `pokpok_listing_report` (ASIN or product page) |

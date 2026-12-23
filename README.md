@@ -35,10 +35,10 @@ table; ask follow-up questions as normal.
 |---|---|
 | `.mcp.json` | the POKPOK remote server, plugin 9 (22 tools: 21 read-only, one that publishes a shareable page) |
 | `skills/pokpok/` | when to use POKPOK, which tool reads what, where the in-chat page can be drawn, and the rules the answers follow |
-| `skills/dr-haos/` | Dr HAOS's voice and answer form, word for word the text the live agent on pokpok.ai runs on |
+| `skills/dr-haos/` | Dr HAOS's voice and answer form, from the text the live agent on pokpok.ai runs on, without its length limits |
 | `SETUP.md` | how the sign-in works in Claude Code and in claude.ai |
 
-The Dr HAOS skill is generated from POKPOK's own file, the same text the live agent runs on.
+The Dr HAOS skill is made from POKPOK's own file for the live agent; it answers when he is asked for by name.
 
 ## Install
 
