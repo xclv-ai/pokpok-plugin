@@ -1,8 +1,8 @@
 {
   "name": "pokpok",
   "displayName": "POKPOK",
-  "version": "9.0.1",
-  "description": "POKPOK measures how people and AI answer engines read a brand's web presence, and shows where the two tell different stories across 17 brand-strategy markers. Connects Claude to POKPOK's reports (plugin 9): answers to the question asked, in Claude's own words, with POKPOK key numbers, cards and infographics drawn beside them, AI visibility read live from POKPOK's tracker; adds Dr HAOS, POKPOK's Brand Perception Agent.",
+  "version": "9.1.0",
+  "description": "See how people and AI read your brand, which brands AI recommends, and what to fix first. POKPOK reads a website the way people do and the way AI does, compares the brand's own website with how ChatGPT reads the brand on 17 brand markers, and turns the findings into a fix list. With Dr HAOS, POKPOK's Brand Perception Agent.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "POKPOK",
@@ -15,13 +15,12 @@
   "keywords": [
     "brand",
     "brand-perception",
-    "ai-visibility",
+    "website",
     "marketing",
-    "answer-engines",
-    "geo",
+    "ai-readiness",
     "dr-haos"
   ],
   "privacyPolicyUrl": "https://pokpok.ai/legal/privacy",
-  "termsOfServiceUrl": "https://pokpok.ai/legal/licensing",
+  "termsOfServiceUrl": "https://pokpok.ai/legal/terms",
   "license": "MIT"
 }

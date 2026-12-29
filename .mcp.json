@@ -2,7 +2,7 @@
   "mcpServers": {
     "pokpok": {
       "type": "http",
-      "url": "https://auth.pokpok.ai/functions/v1/pokpok-plugin-8"
+      "url": "https://mcp.pokpok.ai/mcp"
     }
   }
 }

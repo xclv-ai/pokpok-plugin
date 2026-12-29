@@ -4,12 +4,12 @@
     "name": "POKPOK",
     "url": "https://pokpok.ai"
   },
+  "description": "POKPOK for Claude: how people and AI read a brand, and what to fix first.",
   "plugins": [
     {
       "name": "pokpok",
-      "description": "Brand-perception reports: how people and AI engines read a brand, who AI names instead, what to fix; drawn as a POKPOK page in chats that can draw it. With Dr HAOS, POKPOK's Brand Perception Agent.",
+      "description": "See how people and AI read your brand, which brands AI recommends, and what to fix first.",
       "source": "./"
     }
-  ],
-  "description": "POKPOK brand-perception tools for Claude: how people and AI answer engines read a brand, and what to fix."
+  ]
 }
